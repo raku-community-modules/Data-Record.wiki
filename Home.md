@@ -1,0 +1,1 @@
+Welcome to the `Data::Record` wiki! View the links in the sidebar for documentation on how to use this library.
